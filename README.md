@@ -2,6 +2,8 @@
 
 A lightweight graphic filter written in C that converts any video into ASCII Art in real-time, using a "parasitic" approach by intercepting graphic calls on X11 (also compatible with modern environments via Xwayland)
 
+- **Video walkthrough & demo:** [Watch on YouTube](https://www.youtube.com/watch?v=McUENKbjlp0)
+
 ## How It Works
 
 The project uses the `LD_PRELOAD` technique to hook into a video player (optimized and tested with Parole on XFCE) by intercepting the `XShmPutImage` function of the X11 display server.
